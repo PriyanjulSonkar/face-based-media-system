@@ -143,7 +143,7 @@ This system is licensed under the **MIT License**.
 ---
 
 <div align="center">
-  <p>Built with precision by <b>Priyanshu Kumar</b></p>
+  <p>Built with precision by <b>Priyanjul Sonkar</b></p>
   <p><i>"The face is the ultimate private key."</i></p>
   
   [<kbd> Return to Top ↑ </kbd>](#-vault-os)

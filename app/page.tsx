@@ -2,12 +2,12 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { 
-  ShieldCheck, 
-  ScanFace, 
-  LockKeyhole, 
-  ChevronRight, 
-  Cpu, 
+import {
+  ShieldCheck,
+  ScanFace,
+  LockKeyhole,
+  ChevronRight,
+  Cpu,
   Zap,
   Fingerprint
 } from "lucide-react";
@@ -19,9 +19,9 @@ function HeroSection() {
     <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
       {/* Glowing Orb Background */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#c94a20]/20 rounded-full blur-[120px] pointer-events-none opacity-50 mix-blend-screen" />
-      
+
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center flex flex-col items-center">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
@@ -33,7 +33,7 @@ function HeroSection() {
           </span>
         </motion.div>
 
-        <motion.h1 
+        <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.1 }}
@@ -45,23 +45,23 @@ function HeroSection() {
           </span>
         </motion.h1>
 
-        <motion.p 
+        <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2 }}
           className="text-white/40 text-sm md:text-base max-w-2xl mx-auto leading-relaxed font-mono uppercase tracking-widest mb-12"
         >
-          End-to-end encrypted event galleries powered by AWS Rekognition. 
+          End-to-end encrypted event galleries powered by AWS Rekognition.
           Guests find their photos instantly via facial vector mapping.
         </motion.p>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.3 }}
           className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto"
         >
-          <Link 
+          <Link
             href="/login"
             className="group w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 bg-[#c94a20] text-white rounded-full font-bold uppercase tracking-widest text-[12px] transition-all hover:bg-[#e05325] shadow-[0_0_40px_rgba(201,74,32,0.3)] hover:shadow-[0_0_60px_rgba(201,74,32,0.5)] active:scale-95"
           >
@@ -69,8 +69,8 @@ function HeroSection() {
             Command Center
             <ChevronRight size={16} className="group-hover:translate-x-1 transition-transform" />
           </Link>
-          
-          <Link 
+
+          <Link
             href="/admin/new-event"
             className="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 bg-white/5 border border-white/10 text-white rounded-full font-bold uppercase tracking-widest text-[12px] hover:bg-white/10 transition-all backdrop-blur-md active:scale-95"
           >
@@ -162,7 +162,7 @@ function Footer() {
           </span>
         </div>
         <div className="text-[10px] font-mono text-white/30 uppercase tracking-[0.2em]">
-          Engineered by Priyanshu Kumar
+          Engineered by Priyanjul Sonkar
         </div>
       </div>
     </footer>
@@ -174,11 +174,11 @@ export default function LandingPage() {
   return (
     <main className="min-h-screen bg-[#0d0d0f] font-sans selection:bg-[#c94a20]/30 relative">
       {/* Global Background Texture */}
-      <div 
-        className="fixed inset-0 opacity-[0.03] pointer-events-none z-0" 
-        style={{ backgroundImage: 'radial-gradient(#c94a20 1px, transparent 1px)', backgroundSize: '32px 32px' }} 
+      <div
+        className="fixed inset-0 opacity-[0.03] pointer-events-none z-0"
+        style={{ backgroundImage: 'radial-gradient(#c94a20 1px, transparent 1px)', backgroundSize: '32px 32px' }}
       />
-      
+
       {/* Top Navigation Bar */}
       <nav className="absolute top-0 left-0 w-full p-6 z-50 flex justify-between items-center max-w-7xl mx-auto left-1/2 -translate-x-1/2">
         <div className="text-[14px] font-serif font-bold text-white tracking-tight flex items-center gap-2">

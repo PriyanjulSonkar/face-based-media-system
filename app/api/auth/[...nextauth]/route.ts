@@ -15,7 +15,7 @@ const handler = NextAuth({
           credentials?.username === process.env.ADMIN_USERNAME &&
           credentials?.password === process.env.ADMIN_PASSWORD
         ) {
-          return { id: "priyanshu_kumar_id", name: "Priyanshu Kumar" };
+          return { id: "priyanjul_sonkar_id", name: "Priyanjul Sonkar" };
         }
         return null;
       }
